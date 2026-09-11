@@ -1,0 +1,19 @@
+adapter/statsclient/statsclient.go
+  s_2a50966bca215a::t_216d0653dde68a 159-166
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "e38a8c40f6f2a7ce016ca7f4176294e7a42af771",
+  "prompts": {},
+  "sessions": {
+    "s_2a50966bca215a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "db25699f-0f1d-40dc-8f33-a1f7db6fb8af",
+        "model": "claude-sonnet-5"
+      },
+      "human_author": "Gleb Kogtev <gleb.kogtev@gmail.com>"
+    }
+  }
+}
